@@ -3,7 +3,7 @@
 ![Security Assessment](https://img.shields.io/badge/Security%20Assessment-Enterprise%20PTES%20Standard-red?style=for-the-badge)
 ![Certifications](https://img.shields.io/badge/Methodology-PTES%20%7C%20NIST%20800--115-blue?style=for-the-badge)
 ![Assessor](https://img.shields.io/badge/Lead%20Assessor-Pedro%20Araiz%20(araizcorp)-informational?style=for-the-badge)
-![Total Audited Targets](https://img.shields.io/badge/Total%20Audited%20Targets-143%20Systems-brightgreen?style=for-the-badge)
+![Total Audited Targets](https://img.shields.io/badge/Total%20Audited%20Targets-144%20Systems-brightgreen?style=for-the-badge)
 
 Central repository and technical security assessment portfolio for **araizcorp**, specialized in **enterprise penetration testing, advanced red teaming, and advanced penetration testing, technical vulnerability research, and defensive hardening**.
 
@@ -17,7 +17,7 @@ Every assessment deliverable within this portfolio follows international penetra
 
 ---
 
-## 🟢 Hack The Box Assessment Reports (111 Target Environments)
+## 🟢 Hack The Box Assessment Reports (112 Target Environments)
 
 | # | Target System | Platform | Risk Level | Evidence Assets | Deliverable Link |
 | :-: | :--- | :-: | :-: | :-: | :-: |
@@ -48,90 +48,91 @@ Every assessment deliverable within this portfolio follows international penetra
 | 025 | [Conceal](./hackthebox/conceal/README.md) | Hack The Box | Easy / Medium / Hard | 21 Evidences | [Read Assessment](./hackthebox/conceal/) |
 | 026 | [Control](./hackthebox/control/README.md) | Hack The Box | Easy / Medium / Hard | 21 Evidences | [Read Assessment](./hackthebox/control/) |
 | 027 | [Cronos](./hackthebox/cronos/README.md) | Hack The Box | Easy / Medium / Hard | 11 Evidences | [Read Assessment](./hackthebox/cronos/) |
-| 028 | [Delivery](./hackthebox/delivery/README.md) | Hack The Box | Easy / Medium / Hard | 16 Evidences | [Read Assessment](./hackthebox/delivery/) |
-| 029 | [Devel](./hackthebox/devel/README.md) | Hack The Box | Easy / Medium / Hard | 8 Evidences | [Read Assessment](./hackthebox/devel/) |
-| 030 | [Devoops](./hackthebox/devoops/README.md) | Hack The Box | Easy / Medium / Hard | 13 Evidences | [Read Assessment](./hackthebox/devoops/) |
-| 031 | [Doctor](./hackthebox/doctor/README.md) | Hack The Box | Easy / Medium / Hard | 6 Evidences | [Read Assessment](./hackthebox/doctor/) |
-| 032 | [Europa](./hackthebox/europa/README.md) | Hack The Box | Easy / Medium / Hard | 12 Evidences | [Read Assessment](./hackthebox/europa/) |
-| 033 | [Falafel](./hackthebox/falafel/README.md) | Hack The Box | Easy / Medium / Hard | 28 Evidences | [Read Assessment](./hackthebox/falafel/) |
-| 034 | [Forest](./hackthebox/forest/README.md) | Hack The Box | Easy / Medium / Hard | 12 Evidences | [Read Assessment](./hackthebox/forest/) |
-| 035 | [Friendzone](./hackthebox/friendzone/README.md) | Hack The Box | Easy / Medium / Hard | 16 Evidences | [Read Assessment](./hackthebox/friendzone/) |
-| 036 | [Frolic](./hackthebox/frolic/README.md) | Hack The Box | Easy / Medium / Hard | 22 Evidences | [Read Assessment](./hackthebox/frolic/) |
-| 037 | [Fuze](./hackthebox/fuze/README.md) | Hack The Box | Easy / Medium / Hard | 7 Evidences | [Read Assessment](./hackthebox/fuze/) |
-| 038 | [Grandpa](./hackthebox/grandpa/README.md) | Hack The Box | Easy / Medium / Hard | 9 Evidences | [Read Assessment](./hackthebox/grandpa/) |
-| 039 | [Granny](./hackthebox/granny/README.md) | Hack The Box | Easy / Medium / Hard | 12 Evidences | [Read Assessment](./hackthebox/granny/) |
-| 040 | [Haircut](./hackthebox/haircut/README.md) | Hack The Box | Easy / Medium / Hard | 11 Evidences | [Read Assessment](./hackthebox/haircut/) |
-| 041 | [Hawk](./hackthebox/hawk/README.md) | Hack The Box | Easy / Medium / Hard | 15 Evidences | [Read Assessment](./hackthebox/hawk/) |
-| 042 | [Htb Reactor](./hackthebox/htb-reactor/README.md) | Hack The Box | Easy / Medium / Hard | 0 Evidences | [Read Assessment](./hackthebox/htb-reactor/) |
-| 043 | [Inception](./hackthebox/inception/README.md) | Hack The Box | Easy / Medium / Hard | 15 Evidences | [Read Assessment](./hackthebox/inception/) |
-| 044 | [Irked](./hackthebox/irked/README.md) | Hack The Box | Easy / Medium / Hard | 12 Evidences | [Read Assessment](./hackthebox/irked/) |
-| 045 | [Jail](./hackthebox/jail/README.md) | Hack The Box | Easy / Medium / Hard | 29 Evidences | [Read Assessment](./hackthebox/jail/) |
-| 046 | [Jarvis](./hackthebox/jarvis/README.md) | Hack The Box | Easy / Medium / Hard | 16 Evidences | [Read Assessment](./hackthebox/jarvis/) |
-| 047 | [Jeeves](./hackthebox/jeeves/README.md) | Hack The Box | Easy / Medium / Hard | 12 Evidences | [Read Assessment](./hackthebox/jeeves/) |
-| 048 | [Jerry](./hackthebox/jerry/README.md) | Hack The Box | Easy / Medium / Hard | 7 Evidences | [Read Assessment](./hackthebox/jerry/) |
-| 049 | [Jewel](./hackthebox/jewel/README.md) | Hack The Box | Easy / Medium / Hard | 15 Evidences | [Read Assessment](./hackthebox/jewel/) |
-| 050 | [Joker](./hackthebox/joker/README.md) | Hack The Box | Easy / Medium / Hard | 23 Evidences | [Read Assessment](./hackthebox/joker/) |
-| 051 | [Knife](./hackthebox/knife/README.md) | Hack The Box | Easy / Medium / Hard | 7 Evidences | [Read Assessment](./hackthebox/knife/) |
-| 052 | [Kotorak](./hackthebox/kotorak/README.md) | Hack The Box | Easy / Medium / Hard | 24 Evidences | [Read Assessment](./hackthebox/kotorak/) |
-| 053 | [Lacasadepapel](./hackthebox/lacasadepapel/README.md) | Hack The Box | Easy / Medium / Hard | 23 Evidences | [Read Assessment](./hackthebox/lacasadepapel/) |
-| 054 | [Lame](./hackthebox/lame/README.md) | Hack The Box | Easy / Medium / Hard | 20 Evidences | [Read Assessment](./hackthebox/lame/) |
-| 055 | [Legacy](./hackthebox/legacy/README.md) | Hack The Box | Easy / Medium / Hard | 7 Evidences | [Read Assessment](./hackthebox/legacy/) |
-| 056 | [Lightweight](./hackthebox/lightweight/README.md) | Hack The Box | Easy / Medium / Hard | 16 Evidences | [Read Assessment](./hackthebox/lightweight/) |
-| 057 | [Love](./hackthebox/love/README.md) | Hack The Box | Easy / Medium / Hard | 15 Evidences | [Read Assessment](./hackthebox/love/) |
-| 058 | [Luanne](./hackthebox/luanne/README.md) | Hack The Box | Easy / Medium / Hard | 17 Evidences | [Read Assessment](./hackthebox/luanne/) |
-| 059 | [Magic](./hackthebox/magic/README.md) | Hack The Box | Easy / Medium / Hard | 19 Evidences | [Read Assessment](./hackthebox/magic/) |
-| 060 | [Mango](./hackthebox/mango/README.md) | Hack The Box | Easy / Medium / Hard | 11 Evidences | [Read Assessment](./hackthebox/mango/) |
-| 061 | [Mirai](./hackthebox/mirai/README.md) | Hack The Box | Easy / Medium / Hard | 10 Evidences | [Read Assessment](./hackthebox/mirai/) |
-| 062 | [Monitors](./hackthebox/monitors/README.md) | Hack The Box | Easy / Medium / Hard | 46 Evidences | [Read Assessment](./hackthebox/monitors/) |
-| 063 | [Nest](./hackthebox/nest/README.md) | Hack The Box | Easy / Medium / Hard | 14 Evidences | [Read Assessment](./hackthebox/nest/) |
-| 064 | [Netmon](./hackthebox/netmon/README.md) | Hack The Box | Easy / Medium / Hard | 11 Evidences | [Read Assessment](./hackthebox/netmon/) |
-| 065 | [Networked](./hackthebox/networked/README.md) | Hack The Box | Easy / Medium / Hard | 12 Evidences | [Read Assessment](./hackthebox/networked/) |
-| 066 | [Nibbles](./hackthebox/nibbles/README.md) | Hack The Box | Easy / Medium / Hard | 13 Evidences | [Read Assessment](./hackthebox/nibbles/) |
-| 067 | [Nineveh](./hackthebox/nineveh/README.md) | Hack The Box | Easy / Medium / Hard | 26 Evidences | [Read Assessment](./hackthebox/nineveh/) |
-| 068 | [Node](./hackthebox/node/README.md) | Hack The Box | Easy / Medium / Hard | 22 Evidences | [Read Assessment](./hackthebox/node/) |
-| 069 | [October](./hackthebox/october/README.md) | Hack The Box | Easy / Medium / Hard | 15 Evidences | [Read Assessment](./hackthebox/october/) |
-| 070 | [Omni](./hackthebox/omni/README.md) | Hack The Box | Easy / Medium / Hard | 9 Evidences | [Read Assessment](./hackthebox/omni/) |
-| 071 | [Openadmin](./hackthebox/openadmin/README.md) | Hack The Box | Easy / Medium / Hard | 21 Evidences | [Read Assessment](./hackthebox/openadmin/) |
-| 072 | [Ophiuchi](./hackthebox/ophiuchi/README.md) | Hack The Box | Easy / Medium / Hard | 12 Evidences | [Read Assessment](./hackthebox/ophiuchi/) |
-| 073 | [Optimum](./hackthebox/optimum/README.md) | Hack The Box | Easy / Medium / Hard | 8 Evidences | [Read Assessment](./hackthebox/optimum/) |
-| 074 | [Passage](./hackthebox/passage/README.md) | Hack The Box | Easy / Medium / Hard | 18 Evidences | [Read Assessment](./hackthebox/passage/) |
-| 075 | [Permx](./hackthebox/permx/README.md) | Hack The Box | Easy / Medium / Hard | 24 Evidences | [Read Assessment](./hackthebox/permx/) |
-| 076 | [Pit](./hackthebox/pit/README.md) | Hack The Box | Easy / Medium / Hard | 16 Evidences | [Read Assessment](./hackthebox/pit/) |
-| 077 | [Poison](./hackthebox/poison/README.md) | Hack The Box | Easy / Medium / Hard | 11 Evidences | [Read Assessment](./hackthebox/poison/) |
-| 078 | [Popcorn](./hackthebox/popcorn/README.md) | Hack The Box | Easy / Medium / Hard | 10 Evidences | [Read Assessment](./hackthebox/popcorn/) |
-| 079 | [Postman](./hackthebox/postman/README.md) | Hack The Box | Easy / Medium / Hard | 13 Evidences | [Read Assessment](./hackthebox/postman/) |
-| 080 | [Querier](./hackthebox/querier/README.md) | Hack The Box | Easy / Medium / Hard | 12 Evidences | [Read Assessment](./hackthebox/querier/) |
-| 081 | [Quick](./hackthebox/quick/README.md) | Hack The Box | Easy / Medium / Hard | 41 Evidences | [Read Assessment](./hackthebox/quick/) |
-| 082 | [Ready](./hackthebox/ready/README.md) | Hack The Box | Easy / Medium / Hard | 16 Evidences | [Read Assessment](./hackthebox/ready/) |
-| 083 | [Redcross](./hackthebox/redcross/README.md) | Hack The Box | Easy / Medium / Hard | 25 Evidences | [Read Assessment](./hackthebox/redcross/) |
-| 084 | [Reel](./hackthebox/reel/README.md) | Hack The Box | Easy / Medium / Hard | 27 Evidences | [Read Assessment](./hackthebox/reel/) |
-| 085 | [Reel2](./hackthebox/reel2/README.md) | Hack The Box | Easy / Medium / Hard | 32 Evidences | [Read Assessment](./hackthebox/reel2/) |
-| 086 | [Remote](./hackthebox/remote/README.md) | Hack The Box | Easy / Medium / Hard | 15 Evidences | [Read Assessment](./hackthebox/remote/) |
-| 087 | [Safe](./hackthebox/safe/README.md) | Hack The Box | Easy / Medium / Hard | 17 Evidences | [Read Assessment](./hackthebox/safe/) |
-| 088 | [Sauna](./hackthebox/sauna/README.md) | Hack The Box | Easy / Medium / Hard | 11 Evidences | [Read Assessment](./hackthebox/sauna/) |
-| 089 | [Schooled](./hackthebox/schooled/README.md) | Hack The Box | Easy / Medium / Hard | 25 Evidences | [Read Assessment](./hackthebox/schooled/) |
-| 090 | [Seal](./hackthebox/seal/README.md) | Hack The Box | Easy / Medium / Hard | 19 Evidences | [Read Assessment](./hackthebox/seal/) |
-| 091 | [Secnotes](./hackthebox/secnotes/README.md) | Hack The Box | Easy / Medium / Hard | 11 Evidences | [Read Assessment](./hackthebox/secnotes/) |
-| 092 | [Sense](./hackthebox/sense/README.md) | Hack The Box | Easy / Medium / Hard | 10 Evidences | [Read Assessment](./hackthebox/sense/) |
-| 093 | [Servmon](./hackthebox/servmon/README.md) | Hack The Box | Easy / Medium / Hard | 16 Evidences | [Read Assessment](./hackthebox/servmon/) |
-| 094 | [Shocker](./hackthebox/shocker/README.md) | Hack The Box | Easy / Medium / Hard | 10 Evidences | [Read Assessment](./hackthebox/shocker/) |
-| 095 | [Silo](./hackthebox/silo/README.md) | Hack The Box | Easy / Medium / Hard | 11 Evidences | [Read Assessment](./hackthebox/silo/) |
-| 096 | [Sizzle](./hackthebox/sizzle/README.md) | Hack The Box | Easy / Medium / Hard | 23 Evidences | [Read Assessment](./hackthebox/sizzle/) |
-| 097 | [Sneakymailer](./hackthebox/sneakymailer/README.md) | Hack The Box | Easy / Medium / Hard | 18 Evidences | [Read Assessment](./hackthebox/sneakymailer/) |
-| 098 | [Sniper](./hackthebox/sniper/README.md) | Hack The Box | Easy / Medium / Hard | 23 Evidences | [Read Assessment](./hackthebox/sniper/) |
-| 099 | [Solidstate](./hackthebox/solidstate/README.md) | Hack The Box | Easy / Medium / Hard | 12 Evidences | [Read Assessment](./hackthebox/solidstate/) |
-| 100 | [Static](./hackthebox/static/README.md) | Hack The Box | Easy / Medium / Hard | 41 Evidences | [Read Assessment](./hackthebox/static/) |
-| 101 | [Swagshop](./hackthebox/swagshop/README.md) | Hack The Box | Easy / Medium / Hard | 11 Evidences | [Read Assessment](./hackthebox/swagshop/) |
-| 102 | [Tabby](./hackthebox/tabby/README.md) | Hack The Box | Easy / Medium / Hard | 20 Evidences | [Read Assessment](./hackthebox/tabby/) |
-| 103 | [Tally](./hackthebox/tally/README.md) | Hack The Box | Easy / Medium / Hard | 22 Evidences | [Read Assessment](./hackthebox/tally/) |
-| 104 | [Tartarsauce](./hackthebox/tartarsauce/README.md) | Hack The Box | Easy / Medium / Hard | 20 Evidences | [Read Assessment](./hackthebox/tartarsauce/) |
-| 105 | [Time](./hackthebox/time/README.md) | Hack The Box | Easy / Medium / Hard | 10 Evidences | [Read Assessment](./hackthebox/time/) |
-| 106 | [Traverxec](./hackthebox/traverxec/README.md) | Hack The Box | Easy / Medium / Hard | 14 Evidences | [Read Assessment](./hackthebox/traverxec/) |
-| 107 | [Unobtainium](./hackthebox/unobtainium/README.md) | Hack The Box | Easy / Medium / Hard | 45 Evidences | [Read Assessment](./hackthebox/unobtainium/) |
-| 108 | [Valentine](./hackthebox/valentine/README.md) | Hack The Box | Easy / Medium / Hard | 16 Evidences | [Read Assessment](./hackthebox/valentine/) |
-| 109 | [Worker](./hackthebox/worker/README.md) | Hack The Box | Easy / Medium / Hard | 21 Evidences | [Read Assessment](./hackthebox/worker/) |
-| 110 | [Writer](./hackthebox/writer/README.md) | Hack The Box | Easy / Medium / Hard | 30 Evidences | [Read Assessment](./hackthebox/writer/) |
-| 111 | [Zetta](./hackthebox/zetta/README.md) | Hack The Box | Easy / Medium / Hard | 22 Evidences | [Read Assessment](./hackthebox/zetta/) |
+| 028 | [Darktrust](./hackthebox/darktrust/README.md) | Hack The Box | Easy / Medium / Hard | 11 Evidences | [Read Assessment](./hackthebox/darktrust/) |
+| 029 | [Delivery](./hackthebox/delivery/README.md) | Hack The Box | Easy / Medium / Hard | 16 Evidences | [Read Assessment](./hackthebox/delivery/) |
+| 030 | [Devel](./hackthebox/devel/README.md) | Hack The Box | Easy / Medium / Hard | 8 Evidences | [Read Assessment](./hackthebox/devel/) |
+| 031 | [Devoops](./hackthebox/devoops/README.md) | Hack The Box | Easy / Medium / Hard | 13 Evidences | [Read Assessment](./hackthebox/devoops/) |
+| 032 | [Doctor](./hackthebox/doctor/README.md) | Hack The Box | Easy / Medium / Hard | 6 Evidences | [Read Assessment](./hackthebox/doctor/) |
+| 033 | [Europa](./hackthebox/europa/README.md) | Hack The Box | Easy / Medium / Hard | 12 Evidences | [Read Assessment](./hackthebox/europa/) |
+| 034 | [Falafel](./hackthebox/falafel/README.md) | Hack The Box | Easy / Medium / Hard | 28 Evidences | [Read Assessment](./hackthebox/falafel/) |
+| 035 | [Forest](./hackthebox/forest/README.md) | Hack The Box | Easy / Medium / Hard | 12 Evidences | [Read Assessment](./hackthebox/forest/) |
+| 036 | [Friendzone](./hackthebox/friendzone/README.md) | Hack The Box | Easy / Medium / Hard | 16 Evidences | [Read Assessment](./hackthebox/friendzone/) |
+| 037 | [Frolic](./hackthebox/frolic/README.md) | Hack The Box | Easy / Medium / Hard | 22 Evidences | [Read Assessment](./hackthebox/frolic/) |
+| 038 | [Fuze](./hackthebox/fuze/README.md) | Hack The Box | Easy / Medium / Hard | 7 Evidences | [Read Assessment](./hackthebox/fuze/) |
+| 039 | [Grandpa](./hackthebox/grandpa/README.md) | Hack The Box | Easy / Medium / Hard | 9 Evidences | [Read Assessment](./hackthebox/grandpa/) |
+| 040 | [Granny](./hackthebox/granny/README.md) | Hack The Box | Easy / Medium / Hard | 12 Evidences | [Read Assessment](./hackthebox/granny/) |
+| 041 | [Haircut](./hackthebox/haircut/README.md) | Hack The Box | Easy / Medium / Hard | 11 Evidences | [Read Assessment](./hackthebox/haircut/) |
+| 042 | [Hawk](./hackthebox/hawk/README.md) | Hack The Box | Easy / Medium / Hard | 15 Evidences | [Read Assessment](./hackthebox/hawk/) |
+| 043 | [Htb Reactor](./hackthebox/htb-reactor/README.md) | Hack The Box | Easy / Medium / Hard | 0 Evidences | [Read Assessment](./hackthebox/htb-reactor/) |
+| 044 | [Inception](./hackthebox/inception/README.md) | Hack The Box | Easy / Medium / Hard | 15 Evidences | [Read Assessment](./hackthebox/inception/) |
+| 045 | [Irked](./hackthebox/irked/README.md) | Hack The Box | Easy / Medium / Hard | 12 Evidences | [Read Assessment](./hackthebox/irked/) |
+| 046 | [Jail](./hackthebox/jail/README.md) | Hack The Box | Easy / Medium / Hard | 29 Evidences | [Read Assessment](./hackthebox/jail/) |
+| 047 | [Jarvis](./hackthebox/jarvis/README.md) | Hack The Box | Easy / Medium / Hard | 16 Evidences | [Read Assessment](./hackthebox/jarvis/) |
+| 048 | [Jeeves](./hackthebox/jeeves/README.md) | Hack The Box | Easy / Medium / Hard | 12 Evidences | [Read Assessment](./hackthebox/jeeves/) |
+| 049 | [Jerry](./hackthebox/jerry/README.md) | Hack The Box | Easy / Medium / Hard | 7 Evidences | [Read Assessment](./hackthebox/jerry/) |
+| 050 | [Jewel](./hackthebox/jewel/README.md) | Hack The Box | Easy / Medium / Hard | 15 Evidences | [Read Assessment](./hackthebox/jewel/) |
+| 051 | [Joker](./hackthebox/joker/README.md) | Hack The Box | Easy / Medium / Hard | 23 Evidences | [Read Assessment](./hackthebox/joker/) |
+| 052 | [Knife](./hackthebox/knife/README.md) | Hack The Box | Easy / Medium / Hard | 7 Evidences | [Read Assessment](./hackthebox/knife/) |
+| 053 | [Kotorak](./hackthebox/kotorak/README.md) | Hack The Box | Easy / Medium / Hard | 24 Evidences | [Read Assessment](./hackthebox/kotorak/) |
+| 054 | [Lacasadepapel](./hackthebox/lacasadepapel/README.md) | Hack The Box | Easy / Medium / Hard | 23 Evidences | [Read Assessment](./hackthebox/lacasadepapel/) |
+| 055 | [Lame](./hackthebox/lame/README.md) | Hack The Box | Easy / Medium / Hard | 20 Evidences | [Read Assessment](./hackthebox/lame/) |
+| 056 | [Legacy](./hackthebox/legacy/README.md) | Hack The Box | Easy / Medium / Hard | 7 Evidences | [Read Assessment](./hackthebox/legacy/) |
+| 057 | [Lightweight](./hackthebox/lightweight/README.md) | Hack The Box | Easy / Medium / Hard | 16 Evidences | [Read Assessment](./hackthebox/lightweight/) |
+| 058 | [Love](./hackthebox/love/README.md) | Hack The Box | Easy / Medium / Hard | 15 Evidences | [Read Assessment](./hackthebox/love/) |
+| 059 | [Luanne](./hackthebox/luanne/README.md) | Hack The Box | Easy / Medium / Hard | 17 Evidences | [Read Assessment](./hackthebox/luanne/) |
+| 060 | [Magic](./hackthebox/magic/README.md) | Hack The Box | Easy / Medium / Hard | 19 Evidences | [Read Assessment](./hackthebox/magic/) |
+| 061 | [Mango](./hackthebox/mango/README.md) | Hack The Box | Easy / Medium / Hard | 11 Evidences | [Read Assessment](./hackthebox/mango/) |
+| 062 | [Mirai](./hackthebox/mirai/README.md) | Hack The Box | Easy / Medium / Hard | 10 Evidences | [Read Assessment](./hackthebox/mirai/) |
+| 063 | [Monitors](./hackthebox/monitors/README.md) | Hack The Box | Easy / Medium / Hard | 46 Evidences | [Read Assessment](./hackthebox/monitors/) |
+| 064 | [Nest](./hackthebox/nest/README.md) | Hack The Box | Easy / Medium / Hard | 14 Evidences | [Read Assessment](./hackthebox/nest/) |
+| 065 | [Netmon](./hackthebox/netmon/README.md) | Hack The Box | Easy / Medium / Hard | 11 Evidences | [Read Assessment](./hackthebox/netmon/) |
+| 066 | [Networked](./hackthebox/networked/README.md) | Hack The Box | Easy / Medium / Hard | 12 Evidences | [Read Assessment](./hackthebox/networked/) |
+| 067 | [Nibbles](./hackthebox/nibbles/README.md) | Hack The Box | Easy / Medium / Hard | 13 Evidences | [Read Assessment](./hackthebox/nibbles/) |
+| 068 | [Nineveh](./hackthebox/nineveh/README.md) | Hack The Box | Easy / Medium / Hard | 26 Evidences | [Read Assessment](./hackthebox/nineveh/) |
+| 069 | [Node](./hackthebox/node/README.md) | Hack The Box | Easy / Medium / Hard | 22 Evidences | [Read Assessment](./hackthebox/node/) |
+| 070 | [October](./hackthebox/october/README.md) | Hack The Box | Easy / Medium / Hard | 15 Evidences | [Read Assessment](./hackthebox/october/) |
+| 071 | [Omni](./hackthebox/omni/README.md) | Hack The Box | Easy / Medium / Hard | 9 Evidences | [Read Assessment](./hackthebox/omni/) |
+| 072 | [Openadmin](./hackthebox/openadmin/README.md) | Hack The Box | Easy / Medium / Hard | 21 Evidences | [Read Assessment](./hackthebox/openadmin/) |
+| 073 | [Ophiuchi](./hackthebox/ophiuchi/README.md) | Hack The Box | Easy / Medium / Hard | 12 Evidences | [Read Assessment](./hackthebox/ophiuchi/) |
+| 074 | [Optimum](./hackthebox/optimum/README.md) | Hack The Box | Easy / Medium / Hard | 8 Evidences | [Read Assessment](./hackthebox/optimum/) |
+| 075 | [Passage](./hackthebox/passage/README.md) | Hack The Box | Easy / Medium / Hard | 18 Evidences | [Read Assessment](./hackthebox/passage/) |
+| 076 | [Permx](./hackthebox/permx/README.md) | Hack The Box | Easy / Medium / Hard | 24 Evidences | [Read Assessment](./hackthebox/permx/) |
+| 077 | [Pit](./hackthebox/pit/README.md) | Hack The Box | Easy / Medium / Hard | 16 Evidences | [Read Assessment](./hackthebox/pit/) |
+| 078 | [Poison](./hackthebox/poison/README.md) | Hack The Box | Easy / Medium / Hard | 11 Evidences | [Read Assessment](./hackthebox/poison/) |
+| 079 | [Popcorn](./hackthebox/popcorn/README.md) | Hack The Box | Easy / Medium / Hard | 10 Evidences | [Read Assessment](./hackthebox/popcorn/) |
+| 080 | [Postman](./hackthebox/postman/README.md) | Hack The Box | Easy / Medium / Hard | 13 Evidences | [Read Assessment](./hackthebox/postman/) |
+| 081 | [Querier](./hackthebox/querier/README.md) | Hack The Box | Easy / Medium / Hard | 12 Evidences | [Read Assessment](./hackthebox/querier/) |
+| 082 | [Quick](./hackthebox/quick/README.md) | Hack The Box | Easy / Medium / Hard | 41 Evidences | [Read Assessment](./hackthebox/quick/) |
+| 083 | [Ready](./hackthebox/ready/README.md) | Hack The Box | Easy / Medium / Hard | 16 Evidences | [Read Assessment](./hackthebox/ready/) |
+| 084 | [Redcross](./hackthebox/redcross/README.md) | Hack The Box | Easy / Medium / Hard | 25 Evidences | [Read Assessment](./hackthebox/redcross/) |
+| 085 | [Reel](./hackthebox/reel/README.md) | Hack The Box | Easy / Medium / Hard | 27 Evidences | [Read Assessment](./hackthebox/reel/) |
+| 086 | [Reel2](./hackthebox/reel2/README.md) | Hack The Box | Easy / Medium / Hard | 32 Evidences | [Read Assessment](./hackthebox/reel2/) |
+| 087 | [Remote](./hackthebox/remote/README.md) | Hack The Box | Easy / Medium / Hard | 15 Evidences | [Read Assessment](./hackthebox/remote/) |
+| 088 | [Safe](./hackthebox/safe/README.md) | Hack The Box | Easy / Medium / Hard | 17 Evidences | [Read Assessment](./hackthebox/safe/) |
+| 089 | [Sauna](./hackthebox/sauna/README.md) | Hack The Box | Easy / Medium / Hard | 11 Evidences | [Read Assessment](./hackthebox/sauna/) |
+| 090 | [Schooled](./hackthebox/schooled/README.md) | Hack The Box | Easy / Medium / Hard | 25 Evidences | [Read Assessment](./hackthebox/schooled/) |
+| 091 | [Seal](./hackthebox/seal/README.md) | Hack The Box | Easy / Medium / Hard | 19 Evidences | [Read Assessment](./hackthebox/seal/) |
+| 092 | [Secnotes](./hackthebox/secnotes/README.md) | Hack The Box | Easy / Medium / Hard | 11 Evidences | [Read Assessment](./hackthebox/secnotes/) |
+| 093 | [Sense](./hackthebox/sense/README.md) | Hack The Box | Easy / Medium / Hard | 10 Evidences | [Read Assessment](./hackthebox/sense/) |
+| 094 | [Servmon](./hackthebox/servmon/README.md) | Hack The Box | Easy / Medium / Hard | 16 Evidences | [Read Assessment](./hackthebox/servmon/) |
+| 095 | [Shocker](./hackthebox/shocker/README.md) | Hack The Box | Easy / Medium / Hard | 10 Evidences | [Read Assessment](./hackthebox/shocker/) |
+| 096 | [Silo](./hackthebox/silo/README.md) | Hack The Box | Easy / Medium / Hard | 11 Evidences | [Read Assessment](./hackthebox/silo/) |
+| 097 | [Sizzle](./hackthebox/sizzle/README.md) | Hack The Box | Easy / Medium / Hard | 23 Evidences | [Read Assessment](./hackthebox/sizzle/) |
+| 098 | [Sneakymailer](./hackthebox/sneakymailer/README.md) | Hack The Box | Easy / Medium / Hard | 18 Evidences | [Read Assessment](./hackthebox/sneakymailer/) |
+| 099 | [Sniper](./hackthebox/sniper/README.md) | Hack The Box | Easy / Medium / Hard | 23 Evidences | [Read Assessment](./hackthebox/sniper/) |
+| 100 | [Solidstate](./hackthebox/solidstate/README.md) | Hack The Box | Easy / Medium / Hard | 12 Evidences | [Read Assessment](./hackthebox/solidstate/) |
+| 101 | [Static](./hackthebox/static/README.md) | Hack The Box | Easy / Medium / Hard | 41 Evidences | [Read Assessment](./hackthebox/static/) |
+| 102 | [Swagshop](./hackthebox/swagshop/README.md) | Hack The Box | Easy / Medium / Hard | 11 Evidences | [Read Assessment](./hackthebox/swagshop/) |
+| 103 | [Tabby](./hackthebox/tabby/README.md) | Hack The Box | Easy / Medium / Hard | 20 Evidences | [Read Assessment](./hackthebox/tabby/) |
+| 104 | [Tally](./hackthebox/tally/README.md) | Hack The Box | Easy / Medium / Hard | 22 Evidences | [Read Assessment](./hackthebox/tally/) |
+| 105 | [Tartarsauce](./hackthebox/tartarsauce/README.md) | Hack The Box | Easy / Medium / Hard | 20 Evidences | [Read Assessment](./hackthebox/tartarsauce/) |
+| 106 | [Time](./hackthebox/time/README.md) | Hack The Box | Easy / Medium / Hard | 10 Evidences | [Read Assessment](./hackthebox/time/) |
+| 107 | [Traverxec](./hackthebox/traverxec/README.md) | Hack The Box | Easy / Medium / Hard | 14 Evidences | [Read Assessment](./hackthebox/traverxec/) |
+| 108 | [Unobtainium](./hackthebox/unobtainium/README.md) | Hack The Box | Easy / Medium / Hard | 45 Evidences | [Read Assessment](./hackthebox/unobtainium/) |
+| 109 | [Valentine](./hackthebox/valentine/README.md) | Hack The Box | Easy / Medium / Hard | 16 Evidences | [Read Assessment](./hackthebox/valentine/) |
+| 110 | [Worker](./hackthebox/worker/README.md) | Hack The Box | Easy / Medium / Hard | 21 Evidences | [Read Assessment](./hackthebox/worker/) |
+| 111 | [Writer](./hackthebox/writer/README.md) | Hack The Box | Easy / Medium / Hard | 30 Evidences | [Read Assessment](./hackthebox/writer/) |
+| 112 | [Zetta](./hackthebox/zetta/README.md) | Hack The Box | Easy / Medium / Hard | 22 Evidences | [Read Assessment](./hackthebox/zetta/) |
 
 ---
 
