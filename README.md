@@ -48,7 +48,7 @@ Every assessment deliverable within this portfolio follows international penetra
 | 025 | [Conceal](./hackthebox/conceal/README.md) | Hack The Box | Easy / Medium / Hard | 21 Evidences | [Read Assessment](./hackthebox/conceal/) |
 | 026 | [Control](./hackthebox/control/README.md) | Hack The Box | Easy / Medium / Hard | 21 Evidences | [Read Assessment](./hackthebox/control/) |
 | 027 | [Cronos](./hackthebox/cronos/README.md) | Hack The Box | Easy / Medium / Hard | 11 Evidences | [Read Assessment](./hackthebox/cronos/) |
-| 028 | [Darktrust](./hackthebox/darktrust/README.md) ([CVE-2026-142748](https://github.com/araizcorp/CVE-2026-142748-ORPHEUS-IIS) · [CVE-2026-88235](https://github.com/araizcorp/CVE-2026-88235-DAEDALUS-CBS)) | Hack The Box | Medium | 11 Evidences | [Read Assessment](./hackthebox/darktrust/) |
+| 028 | [Darktrust](./hackthebox/darktrust/README.md) ([CVE-2026-142748](https://github.com/araizcorp/CVE-2026-142748-ORPHEUS-IIS) · [CVE-2026-88235](https://github.com/araizcorp/CVE-2026-88235-DAEDALUS-CBS)) | Hack The Box | Medium | 12 Evidences | [Read Assessment](./hackthebox/darktrust/) |
 | 029 | [Delivery](./hackthebox/delivery/README.md) | Hack The Box | Easy / Medium / Hard | 16 Evidences | [Read Assessment](./hackthebox/delivery/) |
 | 030 | [Devel](./hackthebox/devel/README.md) | Hack The Box | Easy / Medium / Hard | 8 Evidences | [Read Assessment](./hackthebox/devel/) |
 | 031 | [Devoops](./hackthebox/devoops/README.md) | Hack The Box | Easy / Medium / Hard | 13 Evidences | [Read Assessment](./hackthebox/devoops/) |

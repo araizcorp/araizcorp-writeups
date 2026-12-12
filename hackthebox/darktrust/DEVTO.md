@@ -152,11 +152,35 @@ type 'C:\Program Files\WinSCP\WinSCP.ini'
 
 ![winscp-config.png](https://raw.githubusercontent.com/araizcorp/araizcorp-writeups/main/hackthebox/darktrust/images/winscp-config.png)
 
-* **Assessment Finding:** Identified a secondary local account with recoverable WinSCP credentials (plaintexts intentionally omitted).
+* **Assessment Finding:** Identified a saved WinSCP session profile for local account `sarah`, providing encrypted credential material for extraction in Step 07.
 
 ---
 
-#### Step 07: RDP Logon & Interactive Token Verification
+#### Step 07: WinSCP Credential Decryption via `WinSCPPasswdExtractor`
+Extracting the stored session credentials from the recovered `WinSCP.ini` file using [`WinSCPPasswdExtractor`](https://github.com/NeffIsBack/WinSCPPasswdExtractor).
+
+**Tool Installation:**
+```bash
+# Recommended via pipx
+pipx install WinSCPPasswdExtractor
+
+# Or via pip / manual script from GitHub
+pip install WinSCPPasswdExtractor
+# git clone https://github.com/NeffIsBack/WinSCPPasswdExtractor.git
+```
+
+**Credential Extraction:**
+```bash
+WinSCPPasswdExtractor --path ./WinSCP.ini
+```
+
+![winscp-extractor.jpg](https://raw.githubusercontent.com/araizcorp/araizcorp-writeups/main/hackthebox/darktrust/images/winscp-extractor.jpg)
+
+* **Assessment Finding:** Successfully decrypted the saved `Sessions\sarah@dc.darktrust.htb` profile, revealing local user `sarah` and its password for lateral movement.
+
+---
+
+#### Step 08: RDP Logon & Interactive Token Verification
 Validating the recovered credentials against RDP (`3389/TCP`) and inspecting the resulting session token.
 
 ```bash
@@ -170,7 +194,7 @@ xfreerdp /v:<TARGET_IP> /u:<RECOVERED_USER> /p:'<REDACTED>' /dynamic-resolution
 
 ---
 
-#### Step 08: Non-Destructive TrustFall Check ([CVE-2026-88235](https://github.com/araizcorp/CVE-2026-88235-DAEDALUS-CBS))
+#### Step 09: Non-Destructive TrustFall Check ([CVE-2026-88235](https://github.com/araizcorp/CVE-2026-88235-DAEDALUS-CBS))
 Transferring [`daedalus_cbs.exe`](https://github.com/araizcorp/CVE-2026-88235-DAEDALUS-CBS/tree/main/build) to the RDP session and running the non-destructive `check` mode to verify `ICbsSession9` and `CreateExternalTransformerExecutor` access ([DAEDALUS-CBS](https://github.com/araizcorp/CVE-2026-88235-DAEDALUS-CBS)).
 
 ```powershell
@@ -183,7 +207,7 @@ Transferring [`daedalus_cbs.exe`](https://github.com/araizcorp/CVE-2026-88235-DA
 
 ---
 
-#### Step 09: Protected WBEM Staging via TiWorker (`CopyData` — [CVE-2026-88235](https://github.com/araizcorp/CVE-2026-88235-DAEDALUS-CBS))
+#### Step 10: Protected WBEM Staging via TiWorker (`CopyData` — [CVE-2026-88235](https://github.com/araizcorp/CVE-2026-88235-DAEDALUS-CBS))
 Using [`daedalus_cbs.exe copy`](https://github.com/araizcorp/CVE-2026-88235-DAEDALUS-CBS) to construct an offline servicing `CopyData` manifest executed by `TiWorker.exe` (`TrustedInstaller`), placing a controlled DLL into the protected `C:\Windows\System32\wbem\` directory.
 
 ```powershell
@@ -198,7 +222,7 @@ Using [`daedalus_cbs.exe copy`](https://github.com/araizcorp/CVE-2026-88235-DAED
 
 ---
 
-#### Step 10: Service Trigger & `NETWORK SERVICE` Callback
+#### Step 11: Service Trigger & `NETWORK SERVICE` Callback
 Executing `systeminfo` caused the WBEM service path to load the staged `tzres.dll`, returning a privileged service callback.
 
 ```powershell
@@ -211,7 +235,7 @@ systeminfo | Out-Null
 
 ---
 
-#### Step 11: SYSTEM Token Impersonation via SigmaPotato
+#### Step 12: SYSTEM Token Impersonation via SigmaPotato
 Leveraging `SeImpersonatePrivilege` from the `NETWORK SERVICE` context to spawn a final `NT AUTHORITY\SYSTEM` PowerShell session.
 
 ```powershell
