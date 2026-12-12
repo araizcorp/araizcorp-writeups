@@ -9,11 +9,7 @@ cover_image: "https://raw.githubusercontent.com/araizcorp/araizcorp-writeups/mai
 
 # Security Assessment Report: DarkTrust
 
-![Hack The Box](https://img.shields.io/badge/Platform-Hack%20The%20Box-green?style=for-the-badge&logo=hackthebox)
-![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow?style=for-the-badge)
-![OS](https://img.shields.io/badge/OS-Windows-blue?style=for-the-badge)
-![Standards](https://img.shields.io/badge/Standards-PTES%20%2F%20NIST%20SP%20800--115-purple?style=for-the-badge)
-![Assessor](https://img.shields.io/badge/Assessor-araizcorp%20Security%20Labs-blue?style=for-the-badge)
+![Hack The Box](https://img.shields.io/badge/Platform-Hack%20The%20Box-green.png?style=for-the-badge&logo=hackthebox) ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow.png?style=for-the-badge) ![OS](https://img.shields.io/badge/OS-Windows-blue.png?style=for-the-badge) ![Standards](https://img.shields.io/badge/Standards-PTES%20%2F%20NIST%20SP%20800--115-purple.png?style=for-the-badge) ![Assessor](https://img.shields.io/badge/Assessor-araizcorp%20Security%20Labs-blue.png?style=for-the-badge)
 
 **Technical Security Assessment & Penetration Testing Report** conducted on the target environment **DarkTrust** hosted on **Hack The Box**, executed in accordance with **PTES (Penetration Testing Execution Standard)** and **NIST SP 800-115** methodologies.
 
