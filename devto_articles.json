@@ -284,5 +284,9 @@
   "solidstate": "https://dev.to/araizcorp/security-assessment-solidstate-hack-the-box-penetration-testing-report-353l",
   "hackthebox/solidstate": "https://dev.to/araizcorp/security-assessment-solidstate-hack-the-box-penetration-testing-report-353l",
   "swagshop": "https://dev.to/araizcorp/security-assessment-swagshop-hack-the-box-penetration-testing-report-4jld",
-  "hackthebox/swagshop": "https://dev.to/araizcorp/security-assessment-swagshop-hack-the-box-penetration-testing-report-4jld"
+  "hackthebox/swagshop": "https://dev.to/araizcorp/security-assessment-swagshop-hack-the-box-penetration-testing-report-4jld",
+  "darktrust": "https://dev.to/araizcorp/security-assessment-darktrust-hack-the-box-penetration-testing-report-5054",
+  "hackthebox/darktrust": "https://dev.to/araizcorp/security-assessment-darktrust-hack-the-box-penetration-testing-report-5054",
+  "cve-2026-142748-orpheus-iis": "https://dev.to/araizcorp/cve-2026-142748-nemesiis-unauthenticated-classic-aspnet-rce-on-iis-orpheus-iis-l3d",
+  "cve-2026-88235-daedalus-cbs": "https://dev.to/araizcorp/cve-2026-88235-trustfall-windows-cbs-trustedinstaller-primitive-daedalus-cbs-417e"
 }

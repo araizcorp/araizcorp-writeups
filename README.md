@@ -48,7 +48,7 @@ Every assessment deliverable within this portfolio follows international penetra
 | 025 | [Conceal](./hackthebox/conceal/README.md) | Hack The Box | Easy / Medium / Hard | 21 Evidences | [Read Assessment](./hackthebox/conceal/) |
 | 026 | [Control](./hackthebox/control/README.md) | Hack The Box | Easy / Medium / Hard | 21 Evidences | [Read Assessment](./hackthebox/control/) |
 | 027 | [Cronos](./hackthebox/cronos/README.md) | Hack The Box | Easy / Medium / Hard | 11 Evidences | [Read Assessment](./hackthebox/cronos/) |
-| 028 | [Darktrust](./hackthebox/darktrust/README.md) | Hack The Box | Easy / Medium / Hard | 11 Evidences | [Read Assessment](./hackthebox/darktrust/) |
+| 028 | [Darktrust](./hackthebox/darktrust/README.md) ([CVE-2026-142748](https://github.com/araizcorp/CVE-2026-142748-ORPHEUS-IIS) · [CVE-2026-88235](https://github.com/araizcorp/CVE-2026-88235-DAEDALUS-CBS)) | Hack The Box | Medium | 11 Evidences | [Read Assessment](./hackthebox/darktrust/) |
 | 029 | [Delivery](./hackthebox/delivery/README.md) | Hack The Box | Easy / Medium / Hard | 16 Evidences | [Read Assessment](./hackthebox/delivery/) |
 | 030 | [Devel](./hackthebox/devel/README.md) | Hack The Box | Easy / Medium / Hard | 8 Evidences | [Read Assessment](./hackthebox/devel/) |
 | 031 | [Devoops](./hackthebox/devoops/README.md) | Hack The Box | Easy / Medium / Hard | 13 Evidences | [Read Assessment](./hackthebox/devoops/) |
@@ -172,6 +172,15 @@ Every assessment deliverable within this portfolio follows international penetra
 | 30 | [Wgel Ctf](./tryhackme/wgel-ctf/README.md) | TryHackMe | Guided Laboratory | 9 Evidences | [Read Assessment](./tryhackme/wgel-ctf/) |
 | 31 | [Year Of The Rabbit](./tryhackme/year-of-the-rabbit/README.md) | TryHackMe | Guided Laboratory | 13 Evidences | [Read Assessment](./tryhackme/year-of-the-rabbit/) |
 | 32 | [You Got Mail](./tryhackme/you-got-mail/README.md) | TryHackMe | Guided Laboratory | 19 Evidences | [Read Assessment](./tryhackme/you-got-mail/) |
+
+---
+
+## 🔴 Vulnerability Research & CVE PoC Repositories
+
+| CVE | Tool / Project | Target Stack | Validated Machine | GitHub Repository | Dev.to Writeup |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **CVE-2026-142748** | **ORPHEUS-IIS** | IIS 10 / Classic ASP.NET 4.x | [DarkTrust](./hackthebox/darktrust/README.md) | [araizcorp/CVE-2026-142748-ORPHEUS-IIS](https://github.com/araizcorp/CVE-2026-142748-ORPHEUS-IIS) | [Read on Dev.to](https://dev.to/araizcorp/cve-2026-142748-nemesiis-unauthenticated-classic-aspnet-rce-on-iis-orpheus-iis-l3d) |
+| **CVE-2026-88235** | **DAEDALUS-CBS** | Windows CBS / `TrustedInstaller` | [DarkTrust](./hackthebox/darktrust/README.md) | [araizcorp/CVE-2026-88235-DAEDALUS-CBS](https://github.com/araizcorp/CVE-2026-88235-DAEDALUS-CBS) | [Read on Dev.to](https://dev.to/araizcorp/cve-2026-88235-trustfall-windows-cbs-trustedinstaller-primitive-daedalus-cbs-417e) |
 
 ---
 
