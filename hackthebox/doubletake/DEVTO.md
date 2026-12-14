@@ -4,7 +4,7 @@ published: true
 description: "Independent penetration testing notes for DoubleTake (HTB) by AraizCorp, validating CVE-2026-123158 with SALTPHANTOM-SSH and escaping Docker via /deploy."
 tags: cybersecurity, hackthebox, pentesting, infosec
 series: "HackTheBox Enterprise Assessments"
-cover_image: "https://raw.githubusercontent.com/araizcorp/araizcorp-writeups/main/hackthebox/doubletake/images/step-01.png"
+cover_image: "https://raw.githubusercontent.com/araizcorp/araizcorp-writeups/main/hackthebox/doubletake/images/step-06.png"
 ---
 
 # Assessment Field Notes: DoubleTake (Hack The Box)
@@ -30,8 +30,8 @@ Port `80/tcp` requires Basic Auth (`Zentara`), while `22/tcp` runs OpenSSH 10.6 
 python saltphantom_ssh.py 10.129.248.123 -p 22 -u alpine -i
 ```
 
-![Service discovery](https://raw.githubusercontent.com/araizcorp/araizcorp-writeups/main/hackthebox/doubletake/images/step-01.png)
-![SALTPHANTOM-SSH foothold](https://raw.githubusercontent.com/araizcorp/araizcorp-writeups/main/hackthebox/doubletake/images/step-02.png)
+![Service discovery](https://raw.githubusercontent.com/araizcorp/araizcorp-writeups/main/hackthebox/doubletake/images/step-06.png)
+![SALTPHANTOM-SSH foothold](https://raw.githubusercontent.com/araizcorp/araizcorp-writeups/main/hackthebox/doubletake/images/step-04.png)
 
 ---
 
@@ -39,10 +39,10 @@ python saltphantom_ssh.py 10.129.248.123 -p 22 -u alpine -i
 
 Enumerating the container's home directory uncovered `zentara.default/logins.json` with Base64-encoded credentials (`bob:CorrectHorseBatteryStaple`), granting SSH access as `bob`.
 
-![Firefox profile](https://raw.githubusercontent.com/araizcorp/araizcorp-writeups/main/hackthebox/doubletake/images/step-03.png)
-![Profile directory](https://raw.githubusercontent.com/araizcorp/araizcorp-writeups/main/hackthebox/doubletake/images/step-04.png)
-![Recovered logins.json](https://raw.githubusercontent.com/araizcorp/araizcorp-writeups/main/hackthebox/doubletake/images/step-05.png)
-![SSH access as bob](https://raw.githubusercontent.com/araizcorp/araizcorp-writeups/main/hackthebox/doubletake/images/step-06.png)
+![Firefox profile](https://raw.githubusercontent.com/araizcorp/araizcorp-writeups/main/hackthebox/doubletake/images/step-01.png)
+![Profile directory](https://raw.githubusercontent.com/araizcorp/araizcorp-writeups/main/hackthebox/doubletake/images/step-02.png)
+![Recovered logins.json](https://raw.githubusercontent.com/araizcorp/araizcorp-writeups/main/hackthebox/doubletake/images/step-03.png)
+![SSH access as bob](https://raw.githubusercontent.com/araizcorp/araizcorp-writeups/main/hackthebox/doubletake/images/step-05.png)
 ![User flag](https://raw.githubusercontent.com/araizcorp/araizcorp-writeups/main/hackthebox/doubletake/images/step-07.png)
 
 ---
@@ -51,12 +51,12 @@ Enumerating the container's home directory uncovered `zentara.default/logins.jso
 
 The `Zentara` `/deploy` endpoint extracts uploaded `.tar` / `.tar.xz` archives via Docker. Staging a static `xz` binary into `/usr/bin/xz` (`workspace=/`) and triggering `.tar.xz` extraction (`workspace=/workspace`) executed our payload as host `root` (`CVE-2026-41567`).
 
-![Static xz compilation](https://raw.githubusercontent.com/araizcorp/araizcorp-writeups/main/hackthebox/doubletake/images/step-08.png)
-![Packaging plant.tar](https://raw.githubusercontent.com/araizcorp/araizcorp-writeups/main/hackthebox/doubletake/images/step-09.png)
-![Uploading plant.tar](https://raw.githubusercontent.com/araizcorp/araizcorp-writeups/main/hackthebox/doubletake/images/step-10.png)
-![Triggering decompression](https://raw.githubusercontent.com/araizcorp/araizcorp-writeups/main/hackthebox/doubletake/images/step-11.png)
-![Host root callback](https://raw.githubusercontent.com/araizcorp/araizcorp-writeups/main/hackthebox/doubletake/images/step-12.png)
-![Root flag](https://raw.githubusercontent.com/araizcorp/araizcorp-writeups/main/hackthebox/doubletake/images/step-13.png)
+![Static xz compilation](https://raw.githubusercontent.com/araizcorp/araizcorp-writeups/main/hackthebox/doubletake/images/step-09.png)
+![Packaging plant.tar](https://raw.githubusercontent.com/araizcorp/araizcorp-writeups/main/hackthebox/doubletake/images/step-10.png)
+![Uploading plant.tar](https://raw.githubusercontent.com/araizcorp/araizcorp-writeups/main/hackthebox/doubletake/images/step-11.png)
+![Triggering decompression](https://raw.githubusercontent.com/araizcorp/araizcorp-writeups/main/hackthebox/doubletake/images/step-12.png)
+![Host root callback](https://raw.githubusercontent.com/araizcorp/araizcorp-writeups/main/hackthebox/doubletake/images/step-13.png)
+![Root flag](https://raw.githubusercontent.com/araizcorp/araizcorp-writeups/main/hackthebox/doubletake/images/step-08.png)
 
 ---
 
